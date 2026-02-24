@@ -13,3 +13,8 @@ I want to understand real-world GitHub workflow and collaborative development.
 
 ## Fun Fact
 I enjoy solving logical problems.
+
+## Skills
+- C++
+- Python
+- Git Basics
